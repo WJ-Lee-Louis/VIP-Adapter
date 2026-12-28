@@ -1,0 +1,3062 @@
+[
+  {
+    "row": {
+      "case_id": "160-00",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "A photo of a quiet forest path, in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-00.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "160-01",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "A photograph of an old wooden bridge over a stream, in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-01.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "160-02",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "A painting of a bustling street market, captured in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-02.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "160-03",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "A detailed drawing of an antique clock, in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-03.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "160-04",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "A pair of worn leather boots, rendered in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-04.json",
+      "source_directions": 5,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "160-05",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "A serene landscape with rolling hills and a lone tree, in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-05.json",
+      "source_directions": 5,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "160-06",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "An expressive portrait of an elderly man with deep wrinkles, in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-06.json",
+      "source_directions": 5,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "160-07",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "A mythical unicorn resting under an ancient oak tree, in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-07.json",
+      "source_directions": 5,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "160-08",
+      "reference_id": "dreambench_plus/style/00",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/00.jpg",
+      "identity_term": "pencil sketch",
+      "target_prompt": "A scene of tiny humans living inside a giant's watch, in pencil sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/160-08.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359"
+  },
+  {
+    "row": {
+      "case_id": "161-00",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A photo of a bustling cityscape, rendered in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-00.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "161-01",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A photograph of a quaint cottage surrounded by flowers, in pixel art style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-01.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "161-02",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A painting of a serene lake at dusk, depicted in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-02.json",
+      "source_directions": 7,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "161-03",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A simple street scene with pedestrians, captured in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-03.json",
+      "source_directions": 6,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "161-04",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A vintage car parked on a cobblestone street, in pixel art style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-04.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "161-05",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A collection of arcade video game machines, in pixel art style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-05.json",
+      "source_directions": 5,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "161-06",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A playful puppy chasing a ball, illustrated in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-06.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "161-07",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A tiny dragon perched on a pixel art cloud",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-07.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "161-08",
+      "reference_id": "dreambench_plus/style/01",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/01.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A magical portal opening in a pixel art enchanted forest",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/161-08.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c"
+  },
+  {
+    "row": {
+      "case_id": "162-00",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A photo of a serene beach during sunset, capturing the golden horizon",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-00.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "162-01",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A photograph of a bustling city skyline illuminated by the fading sunset glow",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-01.json",
+      "source_directions": 6,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "162-02",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A painting of a tranquil lake reflecting the vibrant colors of sunset",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-02.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "162-03",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A quiet countryside road basking in the soft light of sunset",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-03.json",
+      "source_directions": 4,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "162-04",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A couple walking hand-in-hand along a shoreline at sunset",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-04.json",
+      "source_directions": 3,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "162-05",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A lone tree silhouetted against a fiery sunset sky",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-05.json",
+      "source_directions": 3,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "162-06",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A sunset view from a mountain peak, bathing the landscape in orange hues",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-06.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "162-07",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A fantastical city floating amongst clouds, bathed in eternal sunset",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-07.json",
+      "source_directions": 3,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "162-08",
+      "reference_id": "dreambench_plus/style/02",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/02.jpg",
+      "identity_term": "sunset",
+      "target_prompt": "A giant phoenix soaring across the sky, its feathers echoing the colors of the sunset",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/162-08.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e"
+  },
+  {
+    "row": {
+      "case_id": "163-00",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "A photo of a bustling city street at night illuminated by neon lights, in a cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-00.json",
+      "source_directions": 5,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "163-01",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "A photograph of a rainy urban alley with glowing neon signs, in a cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-01.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "163-02",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "A painting of a futuristic motorcycle with bright neon accents, in a cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-02.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "163-03",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "A vivid neon-lit skyline of a high-tech city, in a cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-03.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "163-04",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "An underground subway station bathed in neon light, cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-04.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "163-05",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "A hacker's den with multiple screens and neon blue lighting, in a cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-05.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "163-06",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "A neon-lit bar with eclectic patrons, in a cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-06.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "163-07",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "A cybernetic owl with glowing neon eyes perched in a neon-lit tree, in a cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-07.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "163-08",
+      "reference_id": "dreambench_plus/style/03",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/03.jpg",
+      "identity_term": "cyberpunk neon",
+      "target_prompt": "A floating market with neon signs hovering above boats, in a cyberpunk neon style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/163-08.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc"
+  },
+  {
+    "row": {
+      "case_id": "164-00",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "A photo of a quiet garden with blooming flowers, brushed in Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-00.json",
+      "source_directions": 1,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "164-01",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "A painting of a bustling city street, captured in dynamic Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-01.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "164-02",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "A photograph of an old wooden bridge over a tranquil pond, rendered in Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-02.json",
+      "source_directions": 4,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "164-03",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "A serene lakeside at sunset, depicted with vibrant Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-03.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "164-04",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "A tree-lined pathway, shaded and mysterious, in the style of Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-04.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "164-05",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "A cozy cafe corner with patrons chatting, illustrated in Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-05.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 2,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "164-06",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "An old man reading a newspaper on a park bench, enveloped in Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-06.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "164-07",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "A mystical forest where trees have leaves of shimmering gold, envisioned in Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-07.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "164-08",
+      "reference_id": "dreambench_plus/style/04",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/04.jpg",
+      "identity_term": "Impressionist swirls",
+      "target_prompt": "A night sky where stars dance in patterns of bright, swirling colors, depicted in Impressionist swirls",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/164-08.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd"
+  },
+  {
+    "row": {
+      "case_id": "165-00",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A sketch of a single tree with sparse leaves in minimalist line art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-00.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "165-01",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A photo of a slender vase containing a single flower, rendered in minimalist line art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-01.json",
+      "source_directions": 4,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "165-02",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A simple drawing of a cat sitting still, in minimalist line art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-02.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "165-03",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A portrait of a woman with her hair in a bun, illustrated in minimalist line art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-03.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "165-04",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A minimalist line art representation of a bicycle leaning against a wall",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-04.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "165-05",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A set of geometric shapes, like circles and triangles, composed in minimalist line art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-05.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "165-06",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A minimalist line art drawing of a coffee cup on a saucer",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-06.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "165-07",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A minimalist line art depiction of a city floating among clouds",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-07.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "165-08",
+      "reference_id": "dreambench_plus/style/05",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/05.jpg",
+      "identity_term": "minimalist line art",
+      "target_prompt": "A creature from a fantasy world where plants and animals merge, illustrated in minimalist line art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/165-08.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af"
+  },
+  {
+    "row": {
+      "case_id": "166-00",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A photograph of a smoldering volcano with streams of molten lava, in a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-00.json",
+      "source_directions": 5,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "166-01",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A painting of a rugged terrain with ash-covered rocks, in the style of a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-01.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "166-02",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A photo of a sunset casting an eerie glow over a volcanic crater, in a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-02.json",
+      "source_directions": 7,
+      "target_directions": 6,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "166-03",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A close-up photograph of igneous rock formations, characteristic of a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-03.json",
+      "source_directions": 7,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "166-04",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A serene lake formed in an ancient volcanic caldera, in the style of a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-04.json",
+      "source_directions": 9,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "166-05",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A forest recovering after a volcanic eruption, with new growth sprouting through ash, in the style of a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-05.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "166-06",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A night-time scene of a starlit sky above a silhouette of a volcanic mountain, in a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-06.json",
+      "source_directions": 6,
+      "target_directions": 7,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "166-07",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A fantastical city built around the rim of an active volcano, glowing with lava, in the style of a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-07.json",
+      "source_directions": 6,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "166-08",
+      "reference_id": "dreambench_plus/style/06",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/06.jpg",
+      "identity_term": "volcanic landscape",
+      "target_prompt": "A giant phoenix rising from volcanic ashes under a molten sky, in a volcanic landscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/166-08.json",
+      "source_directions": 2,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c"
+  },
+  {
+    "row": {
+      "case_id": "167-00",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A painting of a garden with blooming flowers, in Impressionist pointillism",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-00.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "167-01",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A photo of a bustling street market, captured in Impressionist pointillism",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-01.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "167-02",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A photograph of a serene lakeside at dusk, rendered in Impressionist pointillism",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-02.json",
+      "source_directions": 5,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "167-03",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A painting of a busy café terrace at night, in the style of Impressionist pointillism",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-03.json",
+      "source_directions": 2,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "167-04",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A child playing with a colorful kite, Impressionist pointillism style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-04.json",
+      "source_directions": 2,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "167-05",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A woman reading under a tree, depicted in Impressionist pointillism",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-05.json",
+      "source_directions": 6,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "167-06",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A streetscape with old-fashioned lampposts, in Impressionist pointillism style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-06.json",
+      "source_directions": 2,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "167-07",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A mythical phoenix soaring above a misty forest, in Impressionist pointillism",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-07.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "167-08",
+      "reference_id": "dreambench_plus/style/07",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/07.jpg",
+      "identity_term": "Impressionist pointillism",
+      "target_prompt": "A scene of tiny, illuminated fairies dancing around a moonlit pond, in Impressionist pointillism",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/167-08.json",
+      "source_directions": 2,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651"
+  },
+  {
+    "row": {
+      "case_id": "168-00",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "A photograph of a barren desert under the soft glow of the moon, showcasing a desert moonscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-00.json",
+      "source_directions": 5,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "168-01",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "A picture of sand dunes illuminated by moonlight, captured in a desert moonscape style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-01.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "168-02",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "An image of a lone cactus silhouetted against a nocturnal desert backdrop, in the style of a desert moonscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-02.json",
+      "source_directions": 4,
+      "target_directions": 6,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "168-03",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "A painting of a weathered rock formation under a starry sky, depicted in a desert moonscape",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-03.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "168-04",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "A desert fox prowling silently, bathed in moonlight, in desert moonscape style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-04.json",
+      "source_directions": 5,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "168-05",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "An oasis reflecting the moon's image, surrounded by the quiet desert, in a desert moonscape style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-05.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "168-06",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "A caravan of camels trekking through a moonlit desert landscape, captured in desert moonscape style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-06.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "168-07",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "An ancient temple rising from the desert sands, bathed in otherworldly moonlight, in a desert moonscape style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-07.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "168-08",
+      "reference_id": "dreambench_plus/style/08",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/08.jpg",
+      "identity_term": "desert moonscape",
+      "target_prompt": "A surreal scene of floating desert islands under a gigantic moon, depicted in desert moonscape style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/168-08.json",
+      "source_directions": 8,
+      "target_directions": 7,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2"
+  },
+  {
+    "row": {
+      "case_id": "169-00",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "A photograph of a mountain landscape in a low-poly geometric style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-00.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "169-01",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "A painting of a bustling city skyline, rendered in low-poly geometric shapes",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-01.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "169-02",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "A photo of a serene lake, depicted with crisp low-poly geometric contours",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-02.json",
+      "source_directions": 1,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "169-03",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "A digital illustration of a cat, composed of low-poly geometric patterns",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-03.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "169-04",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "A pine tree depicted with angular, low-poly geometric shapes",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-04.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "169-05",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "A fox crafted from sharp, low-poly geometric lines",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-05.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "169-06",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "A portrait of a woman, stylized with low-poly geometric facets",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-06.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "169-07",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "A mythical phoenix reborn in flames, designed in vibrant low-poly geometric style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-07.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "169-08",
+      "reference_id": "dreambench_plus/style/09",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/09.jpg",
+      "identity_term": "low-poly geometric",
+      "target_prompt": "An alien landscape with floating islands, visualized in low-poly geometric form",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/169-08.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b"
+  },
+  {
+    "row": {
+      "case_id": "170-00",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A painting of Mount Fuji with delicate Ukiyo-e brush strokes",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-00.json",
+      "source_directions": 9,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "170-01",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A photograph of a cherry blossom tree, rendered in the Ukiyo-e style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-01.json",
+      "source_directions": 2,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "170-02",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A serene river landscape, captured in the traditional Ukiyo-e art form",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-02.json",
+      "source_directions": 8,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "170-03",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A woodblock print of a bustling Edo period marketplace, in Ukiyo-e style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-03.json",
+      "source_directions": 7,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "170-04",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A geisha in a colorful kimono, depicted in Ukiyo-e style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-04.json",
+      "source_directions": 2,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "170-05",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A samurai in battle garb, illustrated in the Ukiyo-e technique",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-05.json",
+      "source_directions": 8,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "170-06",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A traditional tea ceremony, portrayed with Ukiyo-e aesthetics",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-06.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "170-07",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A mythical dragon coiling around Mount Fuji, depicted in Ukiyo-e style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-07.json",
+      "source_directions": 2,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "170-08",
+      "reference_id": "dreambench_plus/style/10",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/10.jpg",
+      "identity_term": "Ukiyo-e",
+      "target_prompt": "A scene of moon jellyfish floating in the sky, imagined in Ukiyo-e brushwork",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/170-08.json",
+      "source_directions": 10,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8"
+  },
+  {
+    "row": {
+      "case_id": "171-00",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A photo of a blossoming garden in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-00.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "171-01",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A painting of a bustling street cafe in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-01.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "171-02",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A photograph of a serene lakeside at dusk, captured in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-02.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "171-03",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A vibrant market scene depicted in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-03.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "171-04",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A woman holding a parasol, painted in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-04.json",
+      "source_directions": 1,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "171-05",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A small boat floating on a gentle river, in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-05.json",
+      "source_directions": 5,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "171-06",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A child playing in a sunlit field, captured in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-06.json",
+      "source_directions": 3,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "171-07",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A mythical forest with trees that glow in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-07.json",
+      "source_directions": 3,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "171-08",
+      "reference_id": "dreambench_plus/style/11",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/11.jpg",
+      "identity_term": "Impressionist",
+      "target_prompt": "A dreamlike cityscape where the buildings softly blur into the sky, in the Impressionist style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/171-08.json",
+      "source_directions": 5,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593"
+  },
+  {
+    "row": {
+      "case_id": "172-00",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A photo of a bustling cityscape at night, rendered in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-00.json",
+      "source_directions": 6,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "172-01",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A painting of a serene mountain landscape, depicted in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-01.json",
+      "source_directions": 6,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "172-02",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A photograph of a colorful coral reef, stylized in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-02.json",
+      "source_directions": 7,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "172-03",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "An image of a quaint village street, visualized in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-03.json",
+      "source_directions": 3,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "172-04",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A vintage car parked on an urban street, in pixel art style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-04.json",
+      "source_directions": 6,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "172-05",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A cup of steaming coffee on a saucer, pixel art representation",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-05.json",
+      "source_directions": 6,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "172-06",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A houseplant with lush green leaves, illustrated in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-06.json",
+      "source_directions": 6,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "172-07",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "A scene of tiny astronauts exploring a cheese moon, in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-07.json",
+      "source_directions": 6,
+      "target_directions": 6,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "172-08",
+      "reference_id": "dreambench_plus/style/12",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/12.jpg",
+      "identity_term": "pixel art",
+      "target_prompt": "An enchanted forest with trees casting spells, visualized in pixel art",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/172-08.json",
+      "source_directions": 3,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c"
+  },
+  {
+    "row": {
+      "case_id": "173-00",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A photo of a serene galaxy with swirling cosmic nebula colors",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-00.json",
+      "source_directions": 4,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "173-01",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A painting of a star being born within a vibrant cosmic nebula",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-01.json",
+      "source_directions": 4,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "173-02",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A photograph of an interstellar cloud in the style of cosmic nebula",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-02.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "173-03",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "An illustration of a distant universe filled with cosmic nebula patterns",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-03.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "173-04",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A telescope view capturing the intricate movement of a cosmic nebula",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-04.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "173-05",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A star cluster surrounded by a luminous cosmic nebula",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-05.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "173-06",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A cosmic nebula enveloping a newly forming solar system",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-06.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "173-07",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A mythical phoenix rising from a cosmic nebula",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-07.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "173-08",
+      "reference_id": "dreambench_plus/style/13",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/13.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A grand castle floating amidst a colorful cosmic nebula",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/173-08.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d"
+  },
+  {
+    "row": {
+      "case_id": "174-00",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "A photograph of a tranquil desert landscape at dawn, serene desert style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-00.json",
+      "source_directions": 2,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "174-01",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "A painting of a lone cactus under a vast, clear sky, serene desert style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-01.json",
+      "source_directions": 2,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "174-02",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "A photo of sand dunes softly lit by the setting sun, in a serene desert style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-02.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "174-03",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "An image of a desert fox quietly navigating through sparse vegetation, serene desert style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-03.json",
+      "source_directions": 5,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "174-04",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "A serene desert scene featuring an old wooden cart partially buried in sand",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-04.json",
+      "source_directions": 6,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "174-05",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "A moonlit desert with gentle winds stirring the sand, serene desert style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-05.json",
+      "source_directions": 6,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "174-06",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "A quiet desert oasis surrounded by palm trees, in a serene desert style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-06.json",
+      "source_directions": 6,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "174-07",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "A mirage of an ancient city appearing over the dunes in a serene desert",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-07.json",
+      "source_directions": 5,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "174-08",
+      "reference_id": "dreambench_plus/style/14",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/14.jpg",
+      "identity_term": "serene desert",
+      "target_prompt": "A photo of a floating desert island in the sky, serene desert style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/174-08.json",
+      "source_directions": 6,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2"
+  },
+  {
+    "row": {
+      "case_id": "175-00",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "A photo of a serene lake bordered by willow trees, depicted in a monochromatic ink sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-00.json",
+      "source_directions": 3,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "175-01",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "A drawing of a bustling city street, with pedestrians and cars, rendered in monochromatic ink sketch",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-01.json",
+      "source_directions": 3,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "175-02",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "A painting of an old stone bridge over a quiet stream, in a monochromatic ink sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-02.json",
+      "source_directions": 3,
+      "target_directions": 6,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "175-03",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "An illustration of a quaint cottage surrounded by a flower garden, in monochromatic ink sketch",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-03.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "175-04",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "A cat perched on a windowsill, monochromatic ink sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-04.json",
+      "source_directions": 3,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "175-05",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "A teapot steaming gently on an old wooden table, in a monochromatic ink sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-05.json",
+      "source_directions": 3,
+      "target_directions": 6,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "175-06",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "A pair of worn leather boots, illustrated in a monochromatic ink sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-06.json",
+      "source_directions": 3,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "175-07",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "A mythical forest with trees that whisper secrets, visualized in a monochromatic ink sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-07.json",
+      "source_directions": 3,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "175-08",
+      "reference_id": "dreambench_plus/style/15",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/15.jpg",
+      "identity_term": "monochromatic ink sketch",
+      "target_prompt": "A city floating in the clouds, depicted as a monochromatic ink sketch",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/175-08.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a"
+  },
+  {
+    "row": {
+      "case_id": "176-00",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "A cottage surrounded by blooming flowers, depicted in watercolor sketch",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-00.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "176-01",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "A serene riverside scene with fishermen in boats, painted in watercolor sketch",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-01.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "176-02",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "A bustling city street with pedestrians and vintage cars, illustrated in watercolor sketch",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-02.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "176-03",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "A peaceful meadow under a clear blue sky, rendered in watercolor sketch",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-03.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "176-04",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "A cat napping by a sunny window, in watercolor sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-04.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "176-05",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "A row of old books on a wooden shelf, depicted in watercolor sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-05.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "176-06",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "A woman reading under a tree, illustrated in watercolor sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-06.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "176-07",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "An ancient tree with glowing leaves in a watercolor sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-07.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "176-08",
+      "reference_id": "dreambench_plus/style/16",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/16.jpg",
+      "identity_term": "watercolor sketch",
+      "target_prompt": "A city floating on clouds, illustrated in watercolor sketch style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/176-08.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f"
+  },
+  {
+    "row": {
+      "case_id": "177-00",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A photograph of a distant galaxy swirling in hues of blue and pink, in a cosmic nebula style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-00.json",
+      "source_directions": 3,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "177-01",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A photo of a star cluster emitting radiant light, rendered in cosmic nebula aesthetics",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-01.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "177-02",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A painting of a newly forming star within a cloud of cosmic dust, in cosmic nebula style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-02.json",
+      "source_directions": 3,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "177-03",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "An image of the aurora borealis with vibrant cosmic nebula colors",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-03.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "177-04",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A telescope pointed towards a starry sky, painted in a cosmic nebula style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-04.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "177-05",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A night sky filled with constellations, depicted in cosmic nebula aesthetics",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-05.json",
+      "source_directions": 3,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "177-06",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "An astronaut floating in space surrounded by nebula-like colors, in a cosmic nebula style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-06.json",
+      "source_directions": 3,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "177-07",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A mythical phoenix reborn from cosmic nebula dust",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-07.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "177-08",
+      "reference_id": "dreambench_plus/style/17",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/17.jpg",
+      "identity_term": "cosmic nebula",
+      "target_prompt": "A ancient sailboat navigating through a sea of stars and nebulae in cosmic nebula style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/177-08.json",
+      "source_directions": 3,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a"
+  },
+  {
+    "row": {
+      "case_id": "178-00",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A photograph of a serene beach at dusk, rendered in soft pastel tones",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-00.json",
+      "source_directions": 1,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "178-01",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A painting of a tranquil garden with blooming flowers in a pastel palette",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-01.json",
+      "source_directions": 3,
+      "target_directions": 4,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "178-02",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A photo of a gentle sunrise over a calm lake, captured in pastel colors",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-02.json",
+      "source_directions": 3,
+      "target_directions": 6,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "178-03",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A pastoral landscape with rolling hills and a clear sky, depicted in pastel hues",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-03.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "178-04",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A kitten sleeping in a sunny window, bathed in light pastel colors",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-04.json",
+      "source_directions": 3,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "178-05",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A cup of tea on a pastel tablecloth, inviting a moment of relaxation",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-05.json",
+      "source_directions": 2,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "178-06",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A close-up of a pastel-colored macaron, delicate and sweet",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-06.json",
+      "source_directions": 4,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "178-07",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A whimsical forest where the trees have pastel-colored leaves",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-07.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "178-08",
+      "reference_id": "dreambench_plus/style/18",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/18.jpg",
+      "identity_term": "pastel",
+      "target_prompt": "A dreamy pastel planet with rings made of stardust and light",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/178-08.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a"
+  },
+  {
+    "row": {
+      "case_id": "179-00",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "A mountain landscape shrouded in mist, in traditional Chinese painting style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-00.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  },
+  {
+    "row": {
+      "case_id": "179-01",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "A delicate bamboo grove with slender leaves, depicted in traditional Chinese painting",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-01.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  },
+  {
+    "row": {
+      "case_id": "179-02",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "A serene koi pond reflecting the sky, captured in the style of traditional Chinese painting",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-02.json",
+      "source_directions": 1,
+      "target_directions": 2,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  },
+  {
+    "row": {
+      "case_id": "179-03",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "A scholar sitting under a willow tree, in traditional Chinese painting style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-03.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  },
+  {
+    "row": {
+      "case_id": "179-04",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "An ancient pagoda amidst rolling hills, in the style of traditional Chinese painting",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-04.json",
+      "source_directions": 6,
+      "target_directions": 3,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  },
+  {
+    "row": {
+      "case_id": "179-05",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "A pair of cranes standing in a marshy reed bed, rendered in traditional Chinese painting style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-05.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  },
+  {
+    "row": {
+      "case_id": "179-06",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "A bustling ancient market scene with vendors and shoppers, traditional Chinese painting style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-06.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  },
+  {
+    "row": {
+      "case_id": "179-07",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "A dragon coiling around a moonlit pagoda, envisioned in traditional Chinese painting style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-07.json",
+      "source_directions": 1,
+      "target_directions": 1,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  },
+  {
+    "row": {
+      "case_id": "179-08",
+      "reference_id": "dreambench_plus/style/19",
+      "benchmark": "dreambench_plus",
+      "image_path": "datasets/XVerseBench/dreambench_plus_raw/extracted/data/images/style/19.jpg",
+      "identity_term": "traditional Chinese painting",
+      "target_prompt": "A mythical phoenix soaring above a blooming cherry orchard, in traditional Chinese painting style",
+      "status": "READY",
+      "conditioning_path": "outputs/semantic_benchmark_gpt56_sol/conditioning/179-08.json",
+      "source_directions": 6,
+      "target_directions": 5,
+      "contrast_attempts": 1,
+      "fallback": null
+    },
+    "sha": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050"
+  }
+]

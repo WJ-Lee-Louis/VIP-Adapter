@@ -1,0 +1,23 @@
+{
+  "subject_macro": {
+    "CLIP-T": 0.3427001953125,
+    "CLIP-I": 0.7403537326388889,
+    "DINO-I": 0.45735513493418695,
+    "style_score": 0.6114637491603693
+  },
+  "subjects": 20,
+  "cases": 180,
+  "settings": {
+    "seed": 42,
+    "height": 512,
+    "width": 512,
+    "embedded_guidance": 3.5,
+    "num_inference_steps": 30,
+    "enable_shift_rope": true
+  },
+  "lora_alpha": 1,
+  "megastyle": "8ac053fb78602495e3a932789ccc6f5edbed943e",
+  "siglip": "9fdffc58afc957d1a03a25b10dba0329ab15c2a3",
+  "flux": "3de623fc3c33e44ffbe2bad470d0f45bccf2eb21",
+  "manifest_sha256": "090cfc262e568e92cb0fa15ce0962d99b23ad8dd3cf59f97440e4888ba288700"
+}
