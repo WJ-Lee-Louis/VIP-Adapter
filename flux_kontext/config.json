@@ -1,0 +1,13 @@
+{
+  "model": "black-forest-labs/FLUX.1-Kontext-dev",
+  "revision": "5b73edc910e96f4bf9588a4708e2b9a6d0755123",
+  "pipeline": "FluxKontextPipeline",
+  "width": 1024,
+  "height": 1024,
+  "steps": 30,
+  "guidance": 2.5,
+  "seeds": [
+    42
+  ],
+  "dtype": "bfloat16"
+}

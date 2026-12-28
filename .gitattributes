@@ -31,3 +31,5 @@ xlabs_application/requirements*.txt text eol=lf
 
 # Preserve original RunPod metric/manifests and export-record bytes.
 Orthogonalization-InstantX-IP-Adapter/results/runpod/** -text whitespace=cr-at-eol
+
+flux_kontext/results/** -text

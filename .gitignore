@@ -52,3 +52,12 @@ venv/
 /Orthogonalization-InstantX-IP-Adapter/results/runpod/**/*.webp
 /Orthogonalization-InstantX-IP-Adapter/results/runpod/**/*.zip
 /Orthogonalization-InstantX-IP-Adapter/results/runpod/**/*.tar.gz
+
+# FLUX Kontext local data and image artifacts
+/flux_kontext/data/
+/flux_kontext/outputs/
+/flux_kontext/**/*.png
+/flux_kontext/**/*.jpg
+/flux_kontext/**/*.jpeg
+/flux_kontext/**/*.webp
+/flux_kontext/**/*.zip
