@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/QY-H00/Conceptrol",
+  "commit": "5a639814e83c87af1d8730c160ca05c1af4a0aeb",
+  "entry": "demo_sdxl.ipynb",
+  "files": {
+    "demo_sdxl.ipynb": "3b69e0170905417677d64b1a92bcf1e0804b1cb8fb1a67709a9f36996b287d05",
+    "ip_adapter/__init__.py": "5438e9cfda9a8c62848270e789c55a875201b4f66275590a43e9f1aed557d4ec",
+    "ip_adapter/attention_processor.py": "12db0b4ec86939ede8b90dd7c548d79217dbd6b397021e6497c5783c7a5cbe43",
+    "ip_adapter/custom_pipelines.py": "bf5950c9c1547bf156f9978252a248ac5cf5f9685775d41be00e4b95bbb62513",
+    "ip_adapter/ip_adapter.py": "aa2c6606930bdcbeab07df1ddaa89cbf41d1f20682dba398e70a7a076e1199e4",
+    "ip_adapter/resampler.py": "e572afb7e643d639f326314909c547a175eb581978e4e3455a38228f67ae0771",
+    "ip_adapter/utils.py": "b47e7811790f06bb205dec59efc1891bf5fca06f73ea73797a93b7983d7e00c6"
+  }
+}

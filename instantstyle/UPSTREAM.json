@@ -1,0 +1,13 @@
+{
+  "repo": "https://github.com/instantX-research/InstantStyle",
+  "commit": "6b40588e263c958653353ec24eb7eb990cfa3da7",
+  "entry": "infer_style.py",
+  "files": {
+    "infer_style.py": "3f94425b21c813db491f7621b41abf3afac72cd11c7acc21df44ec8bed506b45",
+    "ip_adapter/__init__.py": "13d9f7048823eba9a8f3f6ef289eef5a315de164196bd263b750b9d06d52ada3",
+    "ip_adapter/attention_processor.py": "36656642edce669b2d27150c56790810223abce4a958c6186cfbd5a0eae00d56",
+    "ip_adapter/ip_adapter.py": "e7ab0279938947ff162866dfb4e427f4925806438233878011d4d968980c5e1b",
+    "ip_adapter/resampler.py": "f651b8bfee690c988b202522aa4849f32271228ba49da873858ae44f3df4be8a",
+    "ip_adapter/utils.py": "9b8a05a8ae7fb9c2b694b110b2c40072badcdbfd5b78c646fbf5f84e99adcbc3"
+  }
+}

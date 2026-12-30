@@ -1,0 +1,47 @@
+{
+  "ip-plus": {
+    "method": "ip-plus",
+    "condition": "baseline",
+    "repo": "Conceptrol",
+    "commit": "5a639814e83c87af1d8730c160ca05c1af4a0aeb",
+    "base": "stabilityai/stable-diffusion-xl-base-1.0",
+    "revisions": {
+      "stabilityai/stable-diffusion-xl-base-1.0": "462165984030d82259a11f4367a4eed129e94a7b",
+      "h94/IP-Adapter": "018e402774aeeddd60609b4ecdb7e298259dc729",
+      "openai/clip-vit-base-patch32": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+    },
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "gpu": "L4",
+    "steps": 50,
+    "ip_adapter_scale": 0.6,
+    "guidance_scale": 6.0,
+    "num_tokens": 16,
+    "control_guidance_start": 0.0,
+    "negative_prompt": "deformed, ugly, wrong proportion, low res, bad anatomy, worst quality, low quality"
+  },
+  "conceptrol": {
+    "method": "conceptrol",
+    "condition": "baseline",
+    "repo": "Conceptrol",
+    "commit": "5a639814e83c87af1d8730c160ca05c1af4a0aeb",
+    "base": "stabilityai/stable-diffusion-xl-base-1.0",
+    "revisions": {
+      "stabilityai/stable-diffusion-xl-base-1.0": "462165984030d82259a11f4367a4eed129e94a7b",
+      "h94/IP-Adapter": "018e402774aeeddd60609b4ecdb7e298259dc729",
+      "openai/clip-vit-base-patch32": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+    },
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "gpu": "L4",
+    "steps": 50,
+    "ip_adapter_scale": 1.0,
+    "guidance_scale": 6.0,
+    "num_tokens": 16,
+    "control_guidance_start": 0.2,
+    "negative_prompt": "deformed, ugly, wrong proportion, low res, bad anatomy, worst quality, low quality",
+    "global_masking": true
+  }
+}

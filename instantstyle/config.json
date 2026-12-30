@@ -1,0 +1,48 @@
+{
+  "ip-style": {
+    "method": "ip-style",
+    "condition": "baseline",
+    "repo": "InstantStyle",
+    "commit": "6b40588e263c958653353ec24eb7eb990cfa3da7",
+    "base": "stabilityai/stable-diffusion-xl-base-1.0",
+    "revisions": {
+      "stabilityai/stable-diffusion-xl-base-1.0": "462165984030d82259a11f4367a4eed129e94a7b",
+      "h94/IP-Adapter": "018e402774aeeddd60609b4ecdb7e298259dc729",
+      "openai/clip-vit-base-patch32": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+    },
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "gpu": "L4",
+    "steps": 30,
+    "ip_adapter_scale": 1.0,
+    "guidance_scale": 5.0,
+    "target_blocks": [
+      "block"
+    ],
+    "negative_prompt": "text, watermark, lowres, low quality, worst quality, deformed, glitch, low contrast, noisy, saturation, blurry"
+  },
+  "instantstyle": {
+    "method": "instantstyle",
+    "condition": "baseline",
+    "repo": "InstantStyle",
+    "commit": "6b40588e263c958653353ec24eb7eb990cfa3da7",
+    "base": "stabilityai/stable-diffusion-xl-base-1.0",
+    "revisions": {
+      "stabilityai/stable-diffusion-xl-base-1.0": "462165984030d82259a11f4367a4eed129e94a7b",
+      "h94/IP-Adapter": "018e402774aeeddd60609b4ecdb7e298259dc729",
+      "openai/clip-vit-base-patch32": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268"
+    },
+    "seed": 42,
+    "width": 1024,
+    "height": 1024,
+    "gpu": "L4",
+    "steps": 30,
+    "ip_adapter_scale": 1.0,
+    "guidance_scale": 5.0,
+    "target_blocks": [
+      "up_blocks.0.attentions.1"
+    ],
+    "negative_prompt": "text, watermark, lowres, low quality, worst quality, deformed, glitch, low contrast, noisy, saturation, blurry"
+  }
+}

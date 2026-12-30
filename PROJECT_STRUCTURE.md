@@ -26,6 +26,8 @@ personalize_anything/
 
 ## Model folders
 
+- `instantstyle`, `maskst`, and `conceptrol` contain the pinned SDXL comparison settings and upstream checksums. [sdxl_comparison](sdxl_comparison/README.md) runs the shared DreamBench++ generation and evaluation jobs.
+
 Each model family gets its own top-level folder because the conditioning path differs across implementations.
 
 - `xlabs_flux_ip_adapter`: XLabs IP-Adapter checkpoint for FLUX.1-dev.

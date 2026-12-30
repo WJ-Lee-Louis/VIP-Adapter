@@ -1,0 +1,14 @@
+{
+  "repo": "https://github.com/LinLLLL/MaskST",
+  "commit": "2674b3c27a75ef632606b6799d0b211d445027fc",
+  "entry": "infer_v1_sdxl.py",
+  "files": {
+    "infer_v1_sdxl.py": "fc3a9e3d71cac55451c4d9fc5a4bebfba73141fa4b3407ce2dbe36e94d4ac9ba",
+    "ip_adapter/__init__.py": "2fa4301e79643e78d5efb4099debc1e99c89f9152b461fc56c1f86dd7d9c96b8",
+    "ip_adapter/attention_processor.py": "36656642edce669b2d27150c56790810223abce4a958c6186cfbd5a0eae00d56",
+    "ip_adapter/auto_ip_adapter.py": "93978ec6baa82b432ee3d219ac20dacc8de0d6ca28defe0c7652f8eb139beccd",
+    "ip_adapter/ip_adapter.py": "e7ab0279938947ff162866dfb4e427f4925806438233878011d4d968980c5e1b",
+    "ip_adapter/resampler.py": "f651b8bfee690c988b202522aa4849f32271228ba49da873858ae44f3df4be8a",
+    "ip_adapter/utils.py": "9b8a05a8ae7fb9c2b694b110b2c40072badcdbfd5b78c646fbf5f84e99adcbc3"
+  }
+}

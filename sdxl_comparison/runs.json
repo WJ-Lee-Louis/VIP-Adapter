@@ -1,0 +1,24 @@
+{
+  "style": {
+    "workspace": "louislee",
+    "profile": "method-comparison-dbpp",
+    "app": "ap-swXcTFgMs77fyliN9BvBmf",
+    "call": "fc-01MB2YP2C8TD04RS63ECTQCDDQ",
+    "budget_usd": 9,
+    "methods": [
+      "ip-style",
+      "instantstyle",
+      "maskst"
+    ]
+  },
+  "subject": {
+    "workspace": "woojin716",
+    "profile": "woojin716",
+    "app": "ap-TV4Y6189BXDqEGsYCz4bU9",
+    "call": "fc-01MB2Z2PV5CGFTHXXAX5XJMQG1",
+    "budget_usd": 21.75,
+    "methods": [
+      "conceptrol"
+    ]
+  }
+}
