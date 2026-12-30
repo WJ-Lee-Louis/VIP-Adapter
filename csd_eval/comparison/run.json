@@ -1,0 +1,31 @@
+{
+  "device": "NVIDIA L4",
+  "torch": "2.8.0+cu128",
+  "elapsed_seconds": 75.97403247,
+  "modal_run": "https://modal.com/apps/woojin716/main/ap-urCX5Kz3ZPsUA5rcFEiNhQ",
+  "workspace": "woojin716",
+  "model": "tomg-group-umd/CSD-ViT-L",
+  "revision": "5bc26a6fb0487f3f00a2a7313135103a005b1b67",
+  "sha256": "40e92fad63a361b8136100cd234c42d401ef9b34ff1748234318929ebcc7e7a1",
+  "clip": "https://raw.githubusercontent.com/openai/CLIP/d05afc436d78f1c48dc0dbf8e5980a9d471f35f6/clip/model.py",
+  "pillow": "11.3.0",
+  "preprocess": "RGB bicubic shortest side 224, center crop 224, CLIP normalization",
+  "tf32": false,
+  "metric": "FP32 cosine similarity, CSD last_layer_style, no rescaling",
+  "methods": [
+    "DreamO",
+    "IP-Adapter(0.5)",
+    "IP-Adapter(0.6)",
+    "IP-Adapter(0.7)",
+    "IP-Adapter(0.8)",
+    "IP-Adapter(0.9)",
+    "Kontext",
+    "MegaStyle",
+    "USO",
+    "VIP-Adapter(0.6)",
+    "VIP-Adapter(0.7)",
+    "VIP-Adapter(0.8)",
+    "VIP-Adapter(0.9)",
+    "VIP-Adapter(1.0)"
+  ]
+}

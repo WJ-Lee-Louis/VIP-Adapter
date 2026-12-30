@@ -1,0 +1,1265 @@
+{
+  "source": "vip-kontext-dbpp-a100/results/dreambench_plus/kontext1024-s42/metrics.json",
+  "scores": [
+    {
+      "case_id": "160-00",
+      "generated_sha256": "5100f61ecd85aa2e1a737d4482cc3180d2d01ce51a134139ee21b82c305add28",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "A photo of a quiet forest path, in pencil sketch style"
+    },
+    {
+      "case_id": "160-01",
+      "generated_sha256": "9631c2c51b4ba4632d1b7ac808767e5f983d3e265e36cee6a7dff1f716d9c2e1",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "A photograph of an old wooden bridge over a stream, in pencil sketch style"
+    },
+    {
+      "case_id": "160-02",
+      "generated_sha256": "87a48a8a96b32ed1e98c889586c338087d80f84f7c464d2603dea93871cc90e8",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "A painting of a bustling street market, captured in pencil sketch style"
+    },
+    {
+      "case_id": "160-03",
+      "generated_sha256": "bdde51dd43924dc0fecd86dacee856959326129063e4dc049f349b1d366a0207",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "A detailed drawing of an antique clock, in pencil sketch style"
+    },
+    {
+      "case_id": "160-04",
+      "generated_sha256": "30b6f572f196ac8af38eeeb3b1a2de290ab89e3cdbdfcb73d2c95c011699a694",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "A pair of worn leather boots, rendered in pencil sketch style"
+    },
+    {
+      "case_id": "160-05",
+      "generated_sha256": "70b284518b73e8d425ea90086a7454317fe3996728fe19a52ee207ca05b9f680",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "A serene landscape with rolling hills and a lone tree, in pencil sketch style"
+    },
+    {
+      "case_id": "160-06",
+      "generated_sha256": "611ba1051cded48d4f980b0c498a454aee6ee8683ae8b4584f2365f5b9288f1b",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "An expressive portrait of an elderly man with deep wrinkles, in pencil sketch style"
+    },
+    {
+      "case_id": "160-07",
+      "generated_sha256": "fe2a3fc545b0245044ab4af508de53714cd9e2c103e354cd5a7184ccba285020",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "A mythical unicorn resting under an ancient oak tree, in pencil sketch style"
+    },
+    {
+      "case_id": "160-08",
+      "generated_sha256": "e3129010e0a96262c70adf7de1ce92c66266086207aed912f66857876ef75a8d",
+      "reference_id": "dreambench_plus/style/00",
+      "reference_sha256": "0ee305167c7e046ad69888dcbb26b236e8d8330cc9866253bb82ea9a01bc1359",
+      "target_prompt": "A scene of tiny humans living inside a giant's watch, in pencil sketch style"
+    },
+    {
+      "case_id": "161-00",
+      "generated_sha256": "9aae62c4894973d431295f69723a1139d79eba2edf43b511835b18653ed87400",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A photo of a bustling cityscape, rendered in pixel art"
+    },
+    {
+      "case_id": "161-01",
+      "generated_sha256": "a70a35792139226fff4a1b8e0093b3695a79713bd2f28e0310a83c522c7ba4fa",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A photograph of a quaint cottage surrounded by flowers, in pixel art style"
+    },
+    {
+      "case_id": "161-02",
+      "generated_sha256": "f06cfbdb731d181a4f4df8682ff8d110eefab2c81bd6c496f935c66f4f5cf03e",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A painting of a serene lake at dusk, depicted in pixel art"
+    },
+    {
+      "case_id": "161-03",
+      "generated_sha256": "52406572b79711715522df8aac934984c56313db1a676c193cb60000898f5e19",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A simple street scene with pedestrians, captured in pixel art"
+    },
+    {
+      "case_id": "161-04",
+      "generated_sha256": "8a2e83acf244b079a3e1bed04985c17457d751ddea6314b2344a52a505fdc7d0",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A vintage car parked on a cobblestone street, in pixel art style"
+    },
+    {
+      "case_id": "161-05",
+      "generated_sha256": "38a907686742b3f5e267cb030844d6fd000fe015784b9e6e484f61713833d4e1",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A collection of arcade video game machines, in pixel art style"
+    },
+    {
+      "case_id": "161-06",
+      "generated_sha256": "086aeed3c67ab74e2e514add61df15d414f3b70166e0849a2883b98776a2b8dc",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A playful puppy chasing a ball, illustrated in pixel art"
+    },
+    {
+      "case_id": "161-07",
+      "generated_sha256": "2687ceb1f91fcc426bfec05c90307556d5558ed5519918afec4f0f9007e40e12",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A tiny dragon perched on a pixel art cloud"
+    },
+    {
+      "case_id": "161-08",
+      "generated_sha256": "c740426b13c48d82024688937f0c3c5784f26e7eec65e205914f01c2a65d17da",
+      "reference_id": "dreambench_plus/style/01",
+      "reference_sha256": "36e00824e46342a415b2e200bd471a42b1ab828c4a7e8eb3b4a256cb596de16c",
+      "target_prompt": "A magical portal opening in a pixel art enchanted forest"
+    },
+    {
+      "case_id": "162-00",
+      "generated_sha256": "f7afa5e8657457e5d0c6e712cdcb57cba1525072c3f87c8203d0818c75c75a44",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A photo of a serene beach during sunset, capturing the golden horizon"
+    },
+    {
+      "case_id": "162-01",
+      "generated_sha256": "2acaae0228290f115a8aee68ab7510418fbfafb921ef22849d725678e9881acf",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A photograph of a bustling city skyline illuminated by the fading sunset glow"
+    },
+    {
+      "case_id": "162-02",
+      "generated_sha256": "63063a29f39a9c2c321473623b35d8aeecb341169f0ea3e36367f1069fa3e463",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A painting of a tranquil lake reflecting the vibrant colors of sunset"
+    },
+    {
+      "case_id": "162-03",
+      "generated_sha256": "62e82ff2254b2b9e9a6e688b794513bff9057fa2e4e439c3d6317e823dbd5b3f",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A quiet countryside road basking in the soft light of sunset"
+    },
+    {
+      "case_id": "162-04",
+      "generated_sha256": "12a1f91dfe605461087934dad579039f17ffe3c63f55056eb3661953c74d8f9e",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A couple walking hand-in-hand along a shoreline at sunset"
+    },
+    {
+      "case_id": "162-05",
+      "generated_sha256": "3862a0dc7a5f96783340af88977b41161f50175bde14bb0021c4d20dce11868a",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A lone tree silhouetted against a fiery sunset sky"
+    },
+    {
+      "case_id": "162-06",
+      "generated_sha256": "c2f64faf5725583d58cb065b5243541b6a1531f55979da067ddb96d2612e4c81",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A sunset view from a mountain peak, bathing the landscape in orange hues"
+    },
+    {
+      "case_id": "162-07",
+      "generated_sha256": "43431579ef36535c0238c8078aa475883efcb8de42b497a121b463733218cb65",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A fantastical city floating amongst clouds, bathed in eternal sunset"
+    },
+    {
+      "case_id": "162-08",
+      "generated_sha256": "f8f5fa0a63732c7d7d3e4571586345c0b0c12b89d61abbe498fe123b6013699c",
+      "reference_id": "dreambench_plus/style/02",
+      "reference_sha256": "a997fb7761642a463dbc5c1955f9c40380ebc0b237d8aea17effc2fc1056873e",
+      "target_prompt": "A giant phoenix soaring across the sky, its feathers echoing the colors of the sunset"
+    },
+    {
+      "case_id": "163-00",
+      "generated_sha256": "4c0ce8f08e5f8653859c9b44c6780126d3b3fe2239bfbcc1c6e98b989c232a17",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "A photo of a bustling city street at night illuminated by neon lights, in a cyberpunk neon style"
+    },
+    {
+      "case_id": "163-01",
+      "generated_sha256": "910af31188e11ec6f9b599e3578297cab73f3a4462d475187a5b929f6e287479",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "A photograph of a rainy urban alley with glowing neon signs, in a cyberpunk neon style"
+    },
+    {
+      "case_id": "163-02",
+      "generated_sha256": "86af45ea7d8025fc3944744b05f828aa7f3c1c87406a07cde497edc64219b3c8",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "A painting of a futuristic motorcycle with bright neon accents, in a cyberpunk neon style"
+    },
+    {
+      "case_id": "163-03",
+      "generated_sha256": "def03d3825f4040a077daf4805f4567d301661029e01d7f52fadd71c94af388f",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "A vivid neon-lit skyline of a high-tech city, in a cyberpunk neon style"
+    },
+    {
+      "case_id": "163-04",
+      "generated_sha256": "606a8ecc3395e3f7c84f1a76c6b951aac547a96c2e1f7249915be233c554414e",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "An underground subway station bathed in neon light, cyberpunk neon style"
+    },
+    {
+      "case_id": "163-05",
+      "generated_sha256": "3eaa8577f660e5f9b396aaf873b1a0ff529d08103e801471743eb769b3831dc9",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "A hacker's den with multiple screens and neon blue lighting, in a cyberpunk neon style"
+    },
+    {
+      "case_id": "163-06",
+      "generated_sha256": "146019afa71fc4182626e5a60a422635ae571f3ca388c647f7d7ef6180bb0890",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "A neon-lit bar with eclectic patrons, in a cyberpunk neon style"
+    },
+    {
+      "case_id": "163-07",
+      "generated_sha256": "88354cff820343fb9091d26257ebbe0646e23486f1acf25dbb7dd4ba30f9bd26",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "A cybernetic owl with glowing neon eyes perched in a neon-lit tree, in a cyberpunk neon style"
+    },
+    {
+      "case_id": "163-08",
+      "generated_sha256": "6c538385fe1e60f79e67a59112853d68bf6448ed270fa6870bd94ce08f68aa41",
+      "reference_id": "dreambench_plus/style/03",
+      "reference_sha256": "363bf44f75a3807196fd605d1aab1ce7ed48291caf0fb04c03d34ffd1d6444dc",
+      "target_prompt": "A floating market with neon signs hovering above boats, in a cyberpunk neon style"
+    },
+    {
+      "case_id": "164-00",
+      "generated_sha256": "5fc36e79c095986d8ce6de6482ca80d0767dfa8469afefc67bbeed58c7f9e1ad",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "A photo of a quiet garden with blooming flowers, brushed in Impressionist swirls"
+    },
+    {
+      "case_id": "164-01",
+      "generated_sha256": "18b12bf1e98eff1a6e2c1b61932320f03442c27249e39196a5b7652dc6e580d0",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "A painting of a bustling city street, captured in dynamic Impressionist swirls"
+    },
+    {
+      "case_id": "164-02",
+      "generated_sha256": "dcd78ba0cc821963435ae1f595d9b759bf00422cca475df34d59917306d9453e",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "A photograph of an old wooden bridge over a tranquil pond, rendered in Impressionist swirls"
+    },
+    {
+      "case_id": "164-03",
+      "generated_sha256": "46736325bf099cd2a1b5e459e424a1453acfc102e280acf4747623a3c1e88790",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "A serene lakeside at sunset, depicted with vibrant Impressionist swirls"
+    },
+    {
+      "case_id": "164-04",
+      "generated_sha256": "979e8b4bbf8519291cf13808383e6b429f0c7567909d5398732cefb634e116bd",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "A tree-lined pathway, shaded and mysterious, in the style of Impressionist swirls"
+    },
+    {
+      "case_id": "164-05",
+      "generated_sha256": "0b0f6372c105786b0851b95f3abf8f5d4a95df95c9526a0f7a53ff9aea695b64",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "A cozy cafe corner with patrons chatting, illustrated in Impressionist swirls"
+    },
+    {
+      "case_id": "164-06",
+      "generated_sha256": "bc9a0989d254ec61a6803ec380348705c985b78e854b6a0aa30e0e44b917c473",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "An old man reading a newspaper on a park bench, enveloped in Impressionist swirls"
+    },
+    {
+      "case_id": "164-07",
+      "generated_sha256": "9fb75d33110343da7969676f5e3734a7caa5269992fdc94b57297c0378c7d9e9",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "A mystical forest where trees have leaves of shimmering gold, envisioned in Impressionist swirls"
+    },
+    {
+      "case_id": "164-08",
+      "generated_sha256": "6c027cbdd9ad575fcc09b6d36465b4d4b3d238b4d5cded78334574a0712014ff",
+      "reference_id": "dreambench_plus/style/04",
+      "reference_sha256": "3b52f47779ff3329c6fc5fd928f94c6b7a0068a6931920ce965b0afbc760f4cd",
+      "target_prompt": "A night sky where stars dance in patterns of bright, swirling colors, depicted in Impressionist swirls"
+    },
+    {
+      "case_id": "165-00",
+      "generated_sha256": "58f738081224876c8681231c0b186643fe3f4d8185606312fdd51cd6ed87c78d",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A sketch of a single tree with sparse leaves in minimalist line art"
+    },
+    {
+      "case_id": "165-01",
+      "generated_sha256": "f4dca5a7b7fc60d7526033f1df6f13509f5681d268641c89d7f9173a954c394a",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A photo of a slender vase containing a single flower, rendered in minimalist line art"
+    },
+    {
+      "case_id": "165-02",
+      "generated_sha256": "6603aa6c95275007671406229e46e165a6e131c3bc93467a2e97ee97909081d0",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A simple drawing of a cat sitting still, in minimalist line art"
+    },
+    {
+      "case_id": "165-03",
+      "generated_sha256": "48eea9a26d3f790db22334c8fdd5d0fab7814c2af13b700214f587bc9c48635d",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A portrait of a woman with her hair in a bun, illustrated in minimalist line art"
+    },
+    {
+      "case_id": "165-04",
+      "generated_sha256": "4bab9c8985524a49e12fcb96c96cd0a55a21535e4fd7e4447ec165b4cac85816",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A minimalist line art representation of a bicycle leaning against a wall"
+    },
+    {
+      "case_id": "165-05",
+      "generated_sha256": "15460fd0f8d13a8f4157823091064ffb88a566ebce7c5542a61241996ca7153d",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A set of geometric shapes, like circles and triangles, composed in minimalist line art"
+    },
+    {
+      "case_id": "165-06",
+      "generated_sha256": "8ae3091f6920c633b2f38e09799853c21cf6b89e795a6a7dc9e227bf73737786",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A minimalist line art drawing of a coffee cup on a saucer"
+    },
+    {
+      "case_id": "165-07",
+      "generated_sha256": "20d9d8a7cb6e2303092a2867bacb2c6d8331a7f97d9879652edae49885112297",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A minimalist line art depiction of a city floating among clouds"
+    },
+    {
+      "case_id": "165-08",
+      "generated_sha256": "2ff78c2433e4d9069160240a25a1effec35bb0796013d953b409e22a958f32a5",
+      "reference_id": "dreambench_plus/style/05",
+      "reference_sha256": "712404d96b98938596371ff25f7a35dbce5d864aa2dcdabd8b404a5791b864af",
+      "target_prompt": "A creature from a fantasy world where plants and animals merge, illustrated in minimalist line art"
+    },
+    {
+      "case_id": "166-00",
+      "generated_sha256": "9e7de29cf62b3c61e7ce1dd75b299dc8914c9432d48cdf77730d6e5c19f04a60",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A photograph of a smoldering volcano with streams of molten lava, in a volcanic landscape"
+    },
+    {
+      "case_id": "166-01",
+      "generated_sha256": "3d82f655fc48c2ca81898a08cdb4d0989a8f2727d377dbe411feb5e0d51e4f5c",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A painting of a rugged terrain with ash-covered rocks, in the style of a volcanic landscape"
+    },
+    {
+      "case_id": "166-02",
+      "generated_sha256": "c2ddb218ec36075a5a7754ead9a96fd5a01f0c890e06430fd06d801148b61407",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A photo of a sunset casting an eerie glow over a volcanic crater, in a volcanic landscape"
+    },
+    {
+      "case_id": "166-03",
+      "generated_sha256": "c3dce948cf443b94eaeb0f7d0658f11569504746f7b9de8b9bd4345ad85f6dff",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A close-up photograph of igneous rock formations, characteristic of a volcanic landscape"
+    },
+    {
+      "case_id": "166-04",
+      "generated_sha256": "1c17ae88b9752a9e79e6b64758852b72a88f6b4e6af23dcfc1960914be99979e",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A serene lake formed in an ancient volcanic caldera, in the style of a volcanic landscape"
+    },
+    {
+      "case_id": "166-05",
+      "generated_sha256": "448637e65087219fddf064afc97bcabb5795db1e6f85780570a757ecb8efb6e5",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A forest recovering after a volcanic eruption, with new growth sprouting through ash, in the style of a volcanic landscape"
+    },
+    {
+      "case_id": "166-06",
+      "generated_sha256": "fa8370b8efab312486c0df3b66dca3473e28a4a3bd481d5cb90a0aa2efa1d612",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A night-time scene of a starlit sky above a silhouette of a volcanic mountain, in a volcanic landscape"
+    },
+    {
+      "case_id": "166-07",
+      "generated_sha256": "48f000bcc53cb3e4fa9f50cb575bc34fac41f755e722e63709d0015f4719a126",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A fantastical city built around the rim of an active volcano, glowing with lava, in the style of a volcanic landscape"
+    },
+    {
+      "case_id": "166-08",
+      "generated_sha256": "222bea5133aac5e4c633a73aba9e10e7dee3493d1ab866a696383d8c670b4463",
+      "reference_id": "dreambench_plus/style/06",
+      "reference_sha256": "e253ca9d176628d0990b776afe63e2850b11032a6c451b265fc149ce00c7933c",
+      "target_prompt": "A giant phoenix rising from volcanic ashes under a molten sky, in a volcanic landscape"
+    },
+    {
+      "case_id": "167-00",
+      "generated_sha256": "9bf34df4c427011570a5c74bee8ebcf7313a90603bdeda11557be12b370f9094",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A painting of a garden with blooming flowers, in Impressionist pointillism"
+    },
+    {
+      "case_id": "167-01",
+      "generated_sha256": "da60b775c77a321e158dce2e5c67de560cf60e2bfc7cc5ed006b3e9a16650de6",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A photo of a bustling street market, captured in Impressionist pointillism"
+    },
+    {
+      "case_id": "167-02",
+      "generated_sha256": "4520744f853eae70fcd26f3aa1312a9df9fa417a9cde96ba6aa6bc672ffbbbf0",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A photograph of a serene lakeside at dusk, rendered in Impressionist pointillism"
+    },
+    {
+      "case_id": "167-03",
+      "generated_sha256": "b4c88c02674ae438e01db15b131371fb15ee43ce43a45592226171789a415272",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A painting of a busy caf\u00e9 terrace at night, in the style of Impressionist pointillism"
+    },
+    {
+      "case_id": "167-04",
+      "generated_sha256": "fd3aab512746d20c7ceea5ee44171e0f45954135b38410d4418c1036a51c4f70",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A child playing with a colorful kite, Impressionist pointillism style"
+    },
+    {
+      "case_id": "167-05",
+      "generated_sha256": "9ea317d3023d4cb142361b3d0482fb7a936f696458587f808ec1431e20937972",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A woman reading under a tree, depicted in Impressionist pointillism"
+    },
+    {
+      "case_id": "167-06",
+      "generated_sha256": "0c8332d96955acfcdd9efd8c52631a439d7238c61215b747b16e83ae687cdca8",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A streetscape with old-fashioned lampposts, in Impressionist pointillism style"
+    },
+    {
+      "case_id": "167-07",
+      "generated_sha256": "c88d92a3eff0511aef07c0cbc7f1c3fa7d308a7b8f5c2c5a783166ddc0e1262b",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A mythical phoenix soaring above a misty forest, in Impressionist pointillism"
+    },
+    {
+      "case_id": "167-08",
+      "generated_sha256": "65360d645d0518d035c4a45492d90a3d055d04400be1c696c1984bd58641249f",
+      "reference_id": "dreambench_plus/style/07",
+      "reference_sha256": "03120c17725b5d69f11a5b2793930c02bb6a893cb36af1f3adffb3a785b3a651",
+      "target_prompt": "A scene of tiny, illuminated fairies dancing around a moonlit pond, in Impressionist pointillism"
+    },
+    {
+      "case_id": "168-00",
+      "generated_sha256": "23606273022e5fcd07b35269456666d29f061ec2fa7f9ef616252d65a05ff14e",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "A photograph of a barren desert under the soft glow of the moon, showcasing a desert moonscape"
+    },
+    {
+      "case_id": "168-01",
+      "generated_sha256": "c64cf3f3331546ce617fcec070e516b0a6eccca70e2e83ccd54fe6c98d6155c4",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "A picture of sand dunes illuminated by moonlight, captured in a desert moonscape style"
+    },
+    {
+      "case_id": "168-02",
+      "generated_sha256": "91a89b4e75492d33166c651ed7fc454044e02cc95f0162241af3d1b447265554",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "An image of a lone cactus silhouetted against a nocturnal desert backdrop, in the style of a desert moonscape"
+    },
+    {
+      "case_id": "168-03",
+      "generated_sha256": "00fd25c3800e6f0b8462467182e0bd757ed1f29a2841fdbf449adb9f9a783048",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "A painting of a weathered rock formation under a starry sky, depicted in a desert moonscape"
+    },
+    {
+      "case_id": "168-04",
+      "generated_sha256": "7c26873a015ef462d95a9cfeaf21955cc63e8c4d387bd18e8cd2e912b32a5ce8",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "A desert fox prowling silently, bathed in moonlight, in desert moonscape style"
+    },
+    {
+      "case_id": "168-05",
+      "generated_sha256": "e6f3d425289281d93d29235c84088dfc6856873879dd5ad8539093b4f391ebe0",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "An oasis reflecting the moon's image, surrounded by the quiet desert, in a desert moonscape style"
+    },
+    {
+      "case_id": "168-06",
+      "generated_sha256": "a3ad765d07d53286edcc389d6f435fba51eee4a9741cf7512a9e215b1d4e05e0",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "A caravan of camels trekking through a moonlit desert landscape, captured in desert moonscape style"
+    },
+    {
+      "case_id": "168-07",
+      "generated_sha256": "ab7b152d503b56a15470b8ca18e44d1f654fab24f1e31f390d8726cb45e572a0",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "An ancient temple rising from the desert sands, bathed in otherworldly moonlight, in a desert moonscape style"
+    },
+    {
+      "case_id": "168-08",
+      "generated_sha256": "905ffc15559556e76805a0d7a1c535ba8ff736ef93ce9efb48a802f632ca39e3",
+      "reference_id": "dreambench_plus/style/08",
+      "reference_sha256": "b48700bc86719a622b50707642618c55ec8097e499f19a0cfb702d3c0bab1da2",
+      "target_prompt": "A surreal scene of floating desert islands under a gigantic moon, depicted in desert moonscape style"
+    },
+    {
+      "case_id": "169-00",
+      "generated_sha256": "f0dc0ff8c12932a4da442aec491418a80488ba3bae0402503d4df65c7d115a0b",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "A photograph of a mountain landscape in a low-poly geometric style"
+    },
+    {
+      "case_id": "169-01",
+      "generated_sha256": "c8371f3b89c63c013757bce00e6543722894667efbb98c3f4ac1bcf0951e4a1b",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "A painting of a bustling city skyline, rendered in low-poly geometric shapes"
+    },
+    {
+      "case_id": "169-02",
+      "generated_sha256": "e1a2bf60fecbfa0754a602bb44b2c024f6ca21a7a6a8e831b66cba51143640bc",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "A photo of a serene lake, depicted with crisp low-poly geometric contours"
+    },
+    {
+      "case_id": "169-03",
+      "generated_sha256": "c6ea4ff7715f93033298658321f985d81301d737aaba88e038aac666ed5cd572",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "A digital illustration of a cat, composed of low-poly geometric patterns"
+    },
+    {
+      "case_id": "169-04",
+      "generated_sha256": "d756b27784d3fbfc03915850e780ec13ab58bad96cf0548f85d9b75957125485",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "A pine tree depicted with angular, low-poly geometric shapes"
+    },
+    {
+      "case_id": "169-05",
+      "generated_sha256": "6152e6f2ec0738772becd7cba61fa5113d4f6bf5e79b2b1dd771ec884d97f6aa",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "A fox crafted from sharp, low-poly geometric lines"
+    },
+    {
+      "case_id": "169-06",
+      "generated_sha256": "1b97011d118adae83e57fc7660ce4f15bc91cb7421e687a6960f62228829e92d",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "A portrait of a woman, stylized with low-poly geometric facets"
+    },
+    {
+      "case_id": "169-07",
+      "generated_sha256": "59bdb922c7bdb7735aebb34f8dd2785c0660e492700b372ea8eeeddca7241e36",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "A mythical phoenix reborn in flames, designed in vibrant low-poly geometric style"
+    },
+    {
+      "case_id": "169-08",
+      "generated_sha256": "d8a481242d8e033914fda28e64c87746349c9b1cdd4aa413a7ac53b1c97767a5",
+      "reference_id": "dreambench_plus/style/09",
+      "reference_sha256": "f3b36accefa14f91ac8a719118a9387e9189d97ff5e79e33bd70049a3331e04b",
+      "target_prompt": "An alien landscape with floating islands, visualized in low-poly geometric form"
+    },
+    {
+      "case_id": "170-00",
+      "generated_sha256": "93c9819a44400b01721b12d49d359e76419b7da715e4c46ebf5ad3b91744d0ad",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A painting of Mount Fuji with delicate Ukiyo-e brush strokes"
+    },
+    {
+      "case_id": "170-01",
+      "generated_sha256": "3260f8bf397add45f9570a0e64bbd288a43ec84cff38c95c9effa0340e583b66",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A photograph of a cherry blossom tree, rendered in the Ukiyo-e style"
+    },
+    {
+      "case_id": "170-02",
+      "generated_sha256": "10ffb37807ab80f520c4cc2d205ba53cd049dca7a46f07f315eeab3b921c5e55",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A serene river landscape, captured in the traditional Ukiyo-e art form"
+    },
+    {
+      "case_id": "170-03",
+      "generated_sha256": "1d8bbc5b5749a08a14d7432812c2c50aa22d5b5e1a306094d323f8c00f1a1240",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A woodblock print of a bustling Edo period marketplace, in Ukiyo-e style"
+    },
+    {
+      "case_id": "170-04",
+      "generated_sha256": "b11514371e6f0d45567d12c2905852ac2ace4fbe96d019477bc4755f63c19734",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A geisha in a colorful kimono, depicted in Ukiyo-e style"
+    },
+    {
+      "case_id": "170-05",
+      "generated_sha256": "2839e0f62d1659697de76e06a03642a6e748b963730f2e14a6a5b0c75f2b4504",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A samurai in battle garb, illustrated in the Ukiyo-e technique"
+    },
+    {
+      "case_id": "170-06",
+      "generated_sha256": "3f9839b6bfc8f18bec0f8b734e38b94b4556a67dfcf81570c06b1763886c3d56",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A traditional tea ceremony, portrayed with Ukiyo-e aesthetics"
+    },
+    {
+      "case_id": "170-07",
+      "generated_sha256": "23a840fbff630b0b3c5397bb746d190176536be92d8527f2801e06c39c407f5c",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A mythical dragon coiling around Mount Fuji, depicted in Ukiyo-e style"
+    },
+    {
+      "case_id": "170-08",
+      "generated_sha256": "b2d4a89d44f6ea866ec3e7514bda1780d87203f7ce179f1db90625a84e055cd4",
+      "reference_id": "dreambench_plus/style/10",
+      "reference_sha256": "7d295fbe01922564c35400b4a2ed0d10f8ae9ba4355b0cf9728b07f2528858c8",
+      "target_prompt": "A scene of moon jellyfish floating in the sky, imagined in Ukiyo-e brushwork"
+    },
+    {
+      "case_id": "171-00",
+      "generated_sha256": "ac0e6bf54ce66cf3ed0bb1eca1eea318df56d33f415cb1af1be9af3cdd193c8b",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A photo of a blossoming garden in the Impressionist style"
+    },
+    {
+      "case_id": "171-01",
+      "generated_sha256": "b704f8ceccb83805d68a1d5c8c57ce20fb5147bc2a2bec37d42c3001d3a4aee9",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A painting of a bustling street cafe in the Impressionist style"
+    },
+    {
+      "case_id": "171-02",
+      "generated_sha256": "970bcefffd7fbd61f85c9b82ddb6802bea98ebcf49387666508e279a256b2423",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A photograph of a serene lakeside at dusk, captured in the Impressionist style"
+    },
+    {
+      "case_id": "171-03",
+      "generated_sha256": "bfcdeb350e653eb1aa6f4a7777a243c7b87b4a87c127c8eb567393d2667d5c98",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A vibrant market scene depicted in the Impressionist style"
+    },
+    {
+      "case_id": "171-04",
+      "generated_sha256": "91defa3cdf716386ceca081f258064a82be4f528f643dcc4a21ef222cd43422f",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A woman holding a parasol, painted in the Impressionist style"
+    },
+    {
+      "case_id": "171-05",
+      "generated_sha256": "285ecea858eee28f191f44a48fa96ee6b17b91ecc32a3004adc90db4c6453e60",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A small boat floating on a gentle river, in the Impressionist style"
+    },
+    {
+      "case_id": "171-06",
+      "generated_sha256": "55c24e1e229fb3d2f4ddbc2af44dec6a8b552b9a0e4195385cc065a2d4f2e168",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A child playing in a sunlit field, captured in the Impressionist style"
+    },
+    {
+      "case_id": "171-07",
+      "generated_sha256": "ae24ef46041874bd33c4d493fcdaa6a43d092a6bf72b4a8e710bd119e625e747",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A mythical forest with trees that glow in the Impressionist style"
+    },
+    {
+      "case_id": "171-08",
+      "generated_sha256": "5ad04870a5118fd3ef0757655504e8cd687dc6ceaac38f6cce118d9516f289bf",
+      "reference_id": "dreambench_plus/style/11",
+      "reference_sha256": "3fd3ad1c9368c524b911f3231932503dfc2f6c429b5d6fc9c593b89ae007f593",
+      "target_prompt": "A dreamlike cityscape where the buildings softly blur into the sky, in the Impressionist style"
+    },
+    {
+      "case_id": "172-00",
+      "generated_sha256": "5536ac996e69a5aa498dc698fd9d0938c0df62a63762b96eb35d91042d5ad288",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "A photo of a bustling cityscape at night, rendered in pixel art"
+    },
+    {
+      "case_id": "172-01",
+      "generated_sha256": "c8964506dfbce5e1ca3772f12bf21d7fbdcfa94872bf1d2e7d57a61895303002",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "A painting of a serene mountain landscape, depicted in pixel art"
+    },
+    {
+      "case_id": "172-02",
+      "generated_sha256": "03c68f36071d550dc74569fabb339c18655395a5bbeed91096909c028a0fde2c",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "A photograph of a colorful coral reef, stylized in pixel art"
+    },
+    {
+      "case_id": "172-03",
+      "generated_sha256": "e3594d3f03a6af3bbc31e222a2b832e9c767111e95434d35a73b6a8c16663b00",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "An image of a quaint village street, visualized in pixel art"
+    },
+    {
+      "case_id": "172-04",
+      "generated_sha256": "3299bf61866e657e19a8de4b07169757b34e64e73c1a3de148ea4fc13f35a4fd",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "A vintage car parked on an urban street, in pixel art style"
+    },
+    {
+      "case_id": "172-05",
+      "generated_sha256": "4882d7c4917b8f6b1be25ae77b1f99024635b85a08ed78be1c48fed50f99df2f",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "A cup of steaming coffee on a saucer, pixel art representation"
+    },
+    {
+      "case_id": "172-06",
+      "generated_sha256": "2c84ccc9747f8ce9652a640d790fa33c02a127b2960a146008fe8c3354173c4c",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "A houseplant with lush green leaves, illustrated in pixel art"
+    },
+    {
+      "case_id": "172-07",
+      "generated_sha256": "27c474576f10dba047002a58fd9e01cdd0a3babdbff72ecc2f5d5e773bdbe9a5",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "A scene of tiny astronauts exploring a cheese moon, in pixel art"
+    },
+    {
+      "case_id": "172-08",
+      "generated_sha256": "1f1a268ae8ff5d8b73e91d931ecbfe84c9007abe2e3f95b52fda229c0149d0b2",
+      "reference_id": "dreambench_plus/style/12",
+      "reference_sha256": "c50c0e93b272ad2dc44abc4ae2a6efed4abf405898e975cae7fffa32324a8a4c",
+      "target_prompt": "An enchanted forest with trees casting spells, visualized in pixel art"
+    },
+    {
+      "case_id": "173-00",
+      "generated_sha256": "b365de2b247f9a6747b212c00c2832d6447591de1070ac230a1b68499476ce8b",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "A photo of a serene galaxy with swirling cosmic nebula colors"
+    },
+    {
+      "case_id": "173-01",
+      "generated_sha256": "6cd38ed448f0d278db44fddbb113b3b0ca0112fbe3676e2630c569feab8f1a08",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "A painting of a star being born within a vibrant cosmic nebula"
+    },
+    {
+      "case_id": "173-02",
+      "generated_sha256": "756880184fac84f5ac695d686ad35485277b2e22288f4aba26c42f9eeb7b2e74",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "A photograph of an interstellar cloud in the style of cosmic nebula"
+    },
+    {
+      "case_id": "173-03",
+      "generated_sha256": "fe98cba4a764c4f7381ca4b989194b6bb9ba1f6eb4e0f6ad6eb92c261aa25ba7",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "An illustration of a distant universe filled with cosmic nebula patterns"
+    },
+    {
+      "case_id": "173-04",
+      "generated_sha256": "d72e2a76979693e2db7452dc72c9f403efdb87b4611f6b148399d145702bdc0b",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "A telescope view capturing the intricate movement of a cosmic nebula"
+    },
+    {
+      "case_id": "173-05",
+      "generated_sha256": "1bfbc1d524daf7c179bc55d774a68a77f49df2f3b29c03022e9a0d4c0b8be395",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "A star cluster surrounded by a luminous cosmic nebula"
+    },
+    {
+      "case_id": "173-06",
+      "generated_sha256": "a28f0b1fb5e24aee7734f8883af6c86b53e0292e099ea37e679dfb63077267e6",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "A cosmic nebula enveloping a newly forming solar system"
+    },
+    {
+      "case_id": "173-07",
+      "generated_sha256": "ddad15a2073549fef723103b52aa689466b1e77cbc9512da1bcae0aa318299c3",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "A mythical phoenix rising from a cosmic nebula"
+    },
+    {
+      "case_id": "173-08",
+      "generated_sha256": "9dcf5f026a63663f396ca3c0cba963485f641b4d9544a09bf9d6b338a8d8d9c3",
+      "reference_id": "dreambench_plus/style/13",
+      "reference_sha256": "aa1afb4a0e27a0368eaf580b4c24e03e1929918e445b0c178d1be1f4b84a271d",
+      "target_prompt": "A grand castle floating amidst a colorful cosmic nebula"
+    },
+    {
+      "case_id": "174-00",
+      "generated_sha256": "f6575b8214e5b864f72afe4712397297caeefb23a11354cb827ce5e0d057e084",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "A photograph of a tranquil desert landscape at dawn, serene desert style"
+    },
+    {
+      "case_id": "174-01",
+      "generated_sha256": "2d4b1e362930e876d3cecdd9f4e2c29e5bcbdbfdf2c6e48063ab58808787f115",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "A painting of a lone cactus under a vast, clear sky, serene desert style"
+    },
+    {
+      "case_id": "174-02",
+      "generated_sha256": "048a76475aee09ebe906b7e98980152df763cec1e0c04b2a54ac6f7787d347f4",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "A photo of sand dunes softly lit by the setting sun, in a serene desert style"
+    },
+    {
+      "case_id": "174-03",
+      "generated_sha256": "da284d54215c3f06c87f480990bf32115e4442cad9df0091fc8f8b0067f23ed8",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "An image of a desert fox quietly navigating through sparse vegetation, serene desert style"
+    },
+    {
+      "case_id": "174-04",
+      "generated_sha256": "e0c07af59fa38ad54072f3d034c9a40cb22310aac75b29188db1c1372348bc1e",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "A serene desert scene featuring an old wooden cart partially buried in sand"
+    },
+    {
+      "case_id": "174-05",
+      "generated_sha256": "ad56cf7f68fe0e2c7c5ad3169021a000067cd04a6a22ded6bd219bb20eec697c",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "A moonlit desert with gentle winds stirring the sand, serene desert style"
+    },
+    {
+      "case_id": "174-06",
+      "generated_sha256": "fca2f828d883536e942f67d9f35ecefa70b1f5823bd0796994368bc538a1f6cc",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "A quiet desert oasis surrounded by palm trees, in a serene desert style"
+    },
+    {
+      "case_id": "174-07",
+      "generated_sha256": "72f87bd6e88abbed3faedd37a0f5a2479785b8be32bc381663de805f3c9efb79",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "A mirage of an ancient city appearing over the dunes in a serene desert"
+    },
+    {
+      "case_id": "174-08",
+      "generated_sha256": "9cca7b374c4ad538b31ef92671d69f61a1e06e03766cf6ecac4db63f2bb92790",
+      "reference_id": "dreambench_plus/style/14",
+      "reference_sha256": "b10ccab4436097beceeaba860ad247ab679fea333869bd9c81f8d259df72e8b2",
+      "target_prompt": "A photo of a floating desert island in the sky, serene desert style"
+    },
+    {
+      "case_id": "175-00",
+      "generated_sha256": "1c49efebd387801a7369ef57641b29989c048275c09da633452e2edd3bfc52eb",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "A photo of a serene lake bordered by willow trees, depicted in a monochromatic ink sketch style"
+    },
+    {
+      "case_id": "175-01",
+      "generated_sha256": "e509d54638c25649b78799831b84bb8c73deab6dec3ff4a963fa8042a86d3808",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "A drawing of a bustling city street, with pedestrians and cars, rendered in monochromatic ink sketch"
+    },
+    {
+      "case_id": "175-02",
+      "generated_sha256": "9353666fb950bb5bb372a5c294cbf72654ea6ede2dee7dc4cf89e2b2d76d3d35",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "A painting of an old stone bridge over a quiet stream, in a monochromatic ink sketch style"
+    },
+    {
+      "case_id": "175-03",
+      "generated_sha256": "8912eadc321ddb1956abe5e4a094a2fcf47e565f16e52a75a39049ba18120a0e",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "An illustration of a quaint cottage surrounded by a flower garden, in monochromatic ink sketch"
+    },
+    {
+      "case_id": "175-04",
+      "generated_sha256": "1ef0aa5adb21ad58c70c0dc45066880583529adedae48551af9ffa11c34fe821",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "A cat perched on a windowsill, monochromatic ink sketch style"
+    },
+    {
+      "case_id": "175-05",
+      "generated_sha256": "cff45e22e49a458611309f99e2e249648b210a9295ad588db6783fd9a90ea847",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "A teapot steaming gently on an old wooden table, in a monochromatic ink sketch style"
+    },
+    {
+      "case_id": "175-06",
+      "generated_sha256": "7d856585e81de18b340af487ed810a6be8e0809f03ce2edb4a3d7c8b6d1627b0",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "A pair of worn leather boots, illustrated in a monochromatic ink sketch style"
+    },
+    {
+      "case_id": "175-07",
+      "generated_sha256": "0c3acdfcf3f6424d10f78f7447a4a16e95992b05ab301534bde1e671b42c283a",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "A mythical forest with trees that whisper secrets, visualized in a monochromatic ink sketch style"
+    },
+    {
+      "case_id": "175-08",
+      "generated_sha256": "ae9ca6f42432a09b468a973a0c97ce079a9f83389fc5aaea23766816f9992878",
+      "reference_id": "dreambench_plus/style/15",
+      "reference_sha256": "4b3a83e26079e82ebaf5fe7e220909d4d26538cb5c0a0391f77e6590210f4a5a",
+      "target_prompt": "A city floating in the clouds, depicted as a monochromatic ink sketch"
+    },
+    {
+      "case_id": "176-00",
+      "generated_sha256": "4843d2943358cb57e638217a216332f23b512a1da1774dd9e80fb244988faefc",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "A cottage surrounded by blooming flowers, depicted in watercolor sketch"
+    },
+    {
+      "case_id": "176-01",
+      "generated_sha256": "639f7418154b0b5e55ec3781555ca5e1064663b27a18b1987851357b01d12d09",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "A serene riverside scene with fishermen in boats, painted in watercolor sketch"
+    },
+    {
+      "case_id": "176-02",
+      "generated_sha256": "8ebac91fea5a0895c2476b2ae45df6cea07a54a29be7237bfc71dc6c8f277e1b",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "A bustling city street with pedestrians and vintage cars, illustrated in watercolor sketch"
+    },
+    {
+      "case_id": "176-03",
+      "generated_sha256": "39c657b776be9af632aee0f0afadd9bc31b30cd89eff95746a6c1ef937cf5019",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "A peaceful meadow under a clear blue sky, rendered in watercolor sketch"
+    },
+    {
+      "case_id": "176-04",
+      "generated_sha256": "96c726ce0675b9a230f3d8175506911bebe3d4aa6b1c520faddf5ca88f643db0",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "A cat napping by a sunny window, in watercolor sketch style"
+    },
+    {
+      "case_id": "176-05",
+      "generated_sha256": "4012bd8427e65c1fb3daa1b7352585c96276787e94f8e5e7ef2a57fa5f0ba1ac",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "A row of old books on a wooden shelf, depicted in watercolor sketch style"
+    },
+    {
+      "case_id": "176-06",
+      "generated_sha256": "9c7e672e9ea2b2ea9e1cdb35a9c0c88270d17dec3c2fcc0a366293a965f4e904",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "A woman reading under a tree, illustrated in watercolor sketch style"
+    },
+    {
+      "case_id": "176-07",
+      "generated_sha256": "e85eaea16e19bec7efdb36c4cf871cbeb3c5c2466440ab810d1e48bcf4cb440a",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "An ancient tree with glowing leaves in a watercolor sketch style"
+    },
+    {
+      "case_id": "176-08",
+      "generated_sha256": "73d352e7d3eb0f0f79a06afa1d006c7b1e52bd7f42abfe0b5929a0262eca52fc",
+      "reference_id": "dreambench_plus/style/16",
+      "reference_sha256": "d170550580e7c3d4021566a31dc3aa7501fdcc61d4ef655f885b5a277871cb3f",
+      "target_prompt": "A city floating on clouds, illustrated in watercolor sketch style"
+    },
+    {
+      "case_id": "177-00",
+      "generated_sha256": "e32ac8ca91e3cc805449190650b2776d37f79c3daff437a1d206f671beaaedb8",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "A photograph of a distant galaxy swirling in hues of blue and pink, in a cosmic nebula style"
+    },
+    {
+      "case_id": "177-01",
+      "generated_sha256": "203965da1ffd78335eab46b93a87bcf0059da0136d1b02c7e43c4820d3f33cd5",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "A photo of a star cluster emitting radiant light, rendered in cosmic nebula aesthetics"
+    },
+    {
+      "case_id": "177-02",
+      "generated_sha256": "127c9600be44bc3a835123ccc9b044bb9941402f338747b087b9726450453795",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "A painting of a newly forming star within a cloud of cosmic dust, in cosmic nebula style"
+    },
+    {
+      "case_id": "177-03",
+      "generated_sha256": "22a57bbbd2a01b8fff5d204ffebccdd5eb993fe1f555d15abfb7441e892a66ea",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "An image of the aurora borealis with vibrant cosmic nebula colors"
+    },
+    {
+      "case_id": "177-04",
+      "generated_sha256": "c666fab80ab5ebe13ea7213fdd3f267ccd1b86e53651e52773d8dcf983b4078c",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "A telescope pointed towards a starry sky, painted in a cosmic nebula style"
+    },
+    {
+      "case_id": "177-05",
+      "generated_sha256": "43d63c7c163db9f19c9f6ecf017ac7e523ee664a35a468f33fc8849c3ccff168",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "A night sky filled with constellations, depicted in cosmic nebula aesthetics"
+    },
+    {
+      "case_id": "177-06",
+      "generated_sha256": "95e4085cd48ac49bb4415f2f118231b939e178152b71900c859410c928e51b7a",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "An astronaut floating in space surrounded by nebula-like colors, in a cosmic nebula style"
+    },
+    {
+      "case_id": "177-07",
+      "generated_sha256": "2bca2b8cd841724ab2d28206940c424a614f451a82978bffd3652559b6748b17",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "A mythical phoenix reborn from cosmic nebula dust"
+    },
+    {
+      "case_id": "177-08",
+      "generated_sha256": "c7b8cdbfdada4eaca1a82b11ff16e28de7f213174e116b833907e3665f874ade",
+      "reference_id": "dreambench_plus/style/17",
+      "reference_sha256": "c1139e8f8e061be3be09bed6c56c9c78ca453e639683a71fb185cbc313ad748a",
+      "target_prompt": "A ancient sailboat navigating through a sea of stars and nebulae in cosmic nebula style"
+    },
+    {
+      "case_id": "178-00",
+      "generated_sha256": "fd2e1d7730f5bdb17703925a5f7d21b0fc0c4afad2835973243e0c0d25097e17",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A photograph of a serene beach at dusk, rendered in soft pastel tones"
+    },
+    {
+      "case_id": "178-01",
+      "generated_sha256": "b7818f983ea551aa2beaa30fcc4b23363ebc71cc3968eb3f98acb189e47599c5",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A painting of a tranquil garden with blooming flowers in a pastel palette"
+    },
+    {
+      "case_id": "178-02",
+      "generated_sha256": "0972e35bd7df783b5c5c29ac126dbd32cebdfed142d11245f2a5e951ab27c52c",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A photo of a gentle sunrise over a calm lake, captured in pastel colors"
+    },
+    {
+      "case_id": "178-03",
+      "generated_sha256": "3170067499cb7470a0c0bacf676ce419c3ebc40de2666253024314667fdc16eb",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A pastoral landscape with rolling hills and a clear sky, depicted in pastel hues"
+    },
+    {
+      "case_id": "178-04",
+      "generated_sha256": "8a5076fca16d77ed62202d77731cc8d8ab14f84e93751ec15a4655348aabcc0e",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A kitten sleeping in a sunny window, bathed in light pastel colors"
+    },
+    {
+      "case_id": "178-05",
+      "generated_sha256": "8f7cac2aff430551773741fe0fba561ba0e02d45ed5a37ebc8096ac946e411b7",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A cup of tea on a pastel tablecloth, inviting a moment of relaxation"
+    },
+    {
+      "case_id": "178-06",
+      "generated_sha256": "49f511fb31bf8fd5abe42adb9514f393e89eafc3abb42fc56bbd4ba989586865",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A close-up of a pastel-colored macaron, delicate and sweet"
+    },
+    {
+      "case_id": "178-07",
+      "generated_sha256": "24cd17c9988a89cfae6236334f45b2dd819603d8e596689a16882cd58f641533",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A whimsical forest where the trees have pastel-colored leaves"
+    },
+    {
+      "case_id": "178-08",
+      "generated_sha256": "eab04e9ff857986a18af2f1c65f12933fe1c35b2dfef78d7d837cf25b25fa91c",
+      "reference_id": "dreambench_plus/style/18",
+      "reference_sha256": "e3480d5f031737aed8d7624a45f6bea00e40146799c46979c717e3f4bff1633a",
+      "target_prompt": "A dreamy pastel planet with rings made of stardust and light"
+    },
+    {
+      "case_id": "179-00",
+      "generated_sha256": "184c711303f0a1a5eeebe2bb7042ec29e74f064292ae590f8fd6a62b11f291a6",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "A mountain landscape shrouded in mist, in traditional Chinese painting style"
+    },
+    {
+      "case_id": "179-01",
+      "generated_sha256": "3406abab48363e81ed8af7c1c7add2fa6f84b9b117c25b0aa3db37d57f53f25b",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "A delicate bamboo grove with slender leaves, depicted in traditional Chinese painting"
+    },
+    {
+      "case_id": "179-02",
+      "generated_sha256": "daaaa3a675da3c1ff30b9c3e7fe890493f093caf92f8104c993a67565deab726",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "A serene koi pond reflecting the sky, captured in the style of traditional Chinese painting"
+    },
+    {
+      "case_id": "179-03",
+      "generated_sha256": "aa1a1284f6fa24b8fd3e4c57a49d1b83b205f3798e2db6ec2b49adafed37e5ba",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "A scholar sitting under a willow tree, in traditional Chinese painting style"
+    },
+    {
+      "case_id": "179-04",
+      "generated_sha256": "a4eaed290aaa0057a85437ce666b480c48d3d5b694c492ca42d3df8a2314f72a",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "An ancient pagoda amidst rolling hills, in the style of traditional Chinese painting"
+    },
+    {
+      "case_id": "179-05",
+      "generated_sha256": "232f9ca6f8b075008b81d51a9591cda701bce6f2cbfabcaa6e4ed40952cb68c7",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "A pair of cranes standing in a marshy reed bed, rendered in traditional Chinese painting style"
+    },
+    {
+      "case_id": "179-06",
+      "generated_sha256": "3de27a998ea066b1c686b13dc5ead14e0f8a08c1243603963790f2b762e76b61",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "A bustling ancient market scene with vendors and shoppers, traditional Chinese painting style"
+    },
+    {
+      "case_id": "179-07",
+      "generated_sha256": "c92065ecd10d467000a162e600d8bcfe3e8a94c61ee00778c8d37b382396a12c",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "A dragon coiling around a moonlit pagoda, envisioned in traditional Chinese painting style"
+    },
+    {
+      "case_id": "179-08",
+      "generated_sha256": "59aacdcadb65b4ff2fd3de1acb43f358567cea10fd711022967fd2cef77a1a94",
+      "reference_id": "dreambench_plus/style/19",
+      "reference_sha256": "e63e21a915504b530fc053b0cc31b517f335b4390b2e9fc301036b8c65dee050",
+      "target_prompt": "A mythical phoenix soaring above a blooming cherry orchard, in traditional Chinese painting style"
+    }
+  ]
+}
